@@ -5,7 +5,7 @@ _Note:_ You will require a GitHub account for these steps to work correctly.
   ![](https://github.com/aimacode/aima-java/wiki/images/ighi_1_clone_respository.png) <br>
 * Hit the `Clone` button (you will need to wait a little bit while the repository is downloaded to your local drive).
 * When the `Checkout From Version Dialog` pops up press `Yes`:<br>
-  ![](https://github.com/aimacode/aima-java/wiki/images/ighi_2_checkout_from_version_control.png) <br>
+  ![](http://aima.cs.berkeley.edu/cover.jpg) <br>
 * In the `Import Project` dialog select the `Import project from external model` radio button and select `Eclipse`: <br>
   [[images/ighi2_3_import_project_from_external_model.png]] <br>
 * Hit the `Next >` button.
